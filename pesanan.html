@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Pemesanan cabai Jagonya Pedas dengan keranjang, diskon bertingkat, dan struk.">
+  <title>Pesan Cabai | Jagonya Pedas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="index.html">
+      <img src="assets/logo.jpg" alt="Logo Jagonya Pedas">
+      <span>Jagonya Pedas</span>
+    </a>
+    <nav>
+      <a href="index.html">Beranda</a>
+      <a href="produk.html">Produk</a>
+      <a href="kontak.html">Kontak</a>
+      <a href="pesanan.html" class="aktif">Pesan</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="tengah">
+      <h1>Pesan Cabai</h1>
+      <p>Pilih produk dan jumlah (kg). Diskon: 5% mulai Rp 100.000, 10% mulai Rp 250.000, 15% mulai Rp 500.000. Ongkir Rp 10.000, gratis untuk belanja mulai Rp 150.000 atau ambil sendiri.</p>
+    </section>
+
+    <div id="kotak-pesan" class="pesan sukses" role="status" aria-live="polite">Silakan pilih produk.</div>
+
+    <section>
+      <h2>Katalog Produk</h2>
+      <div class="tabel-wrap">
+        <table class="tabel">
+          <thead>
+            <tr><th>Produk</th><th>Kategori</th><th class="kanan">Harga</th><th class="kanan">Stok</th><th>Jumlah (kg)</th><th>Aksi</th></tr>
+          </thead>
+          <tbody id="isi-katalog"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2>Keranjang</h2>
+      <div class="tabel-wrap">
+        <table class="tabel">
+          <thead>
+            <tr><th>Produk</th><th class="kanan">Jumlah</th><th class="kanan">Harga</th><th class="kanan">Jumlah Harga</th><th>Aksi</th></tr>
+          </thead>
+          <tbody id="isi-keranjang"></tbody>
+        </table>
+      </div>
+
+      <div class="kartu ringkasan">
+        <p><span>Total berat</span><span id="nilai-berat">0 kg</span></p>
+        <p><span>Subtotal</span><span id="nilai-subtotal">Rp 0</span></p>
+        <p><span id="label-diskon">Diskon (0%)</span><span id="nilai-diskon">-Rp 0</span></p>
+        <p><span>Ongkir</span><span id="nilai-ongkir">Rp 0</span></p>
+        <p class="total"><span>Total bayar</span><span id="nilai-total">Rp 0</span></p>
+
+        <div class="opsi-form">
+          <div>
+            <label for="nama-pembeli"><strong>Nama pembeli</strong></label>
+            <input type="text" id="nama-pembeli" placeholder="Nama Anda">
+          </div>
+          <div>
+            <label for="metode-pengiriman"><strong>Pengiriman</strong></label>
+            <select id="metode-pengiriman">
+              <option value="antar">Diantar (ongkir Rp 10.000)</option>
+              <option value="ambil">Ambil sendiri</option>
+            </select>
+          </div>
+        </div>
+        <p style="display:block; margin-top:14px;"><button type="button" id="tombol-bayar" class="tombol">Bayar &amp; Cetak Struk</button></p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Struk</h2>
+      <pre id="kotak-struk" class="struk">Struk akan tampil di sini setelah pembayaran.</pre>
+      <button type="button" id="tombol-print" class="tombol terang">Cetak Halaman</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Jagonya Pedas &middot; Jl. Soekarno Hatta</p>
+    <p>WhatsApp: <a href="https://wa.me/6285752414144" target="_blank" rel="noopener">0857-5241-4144</a> &middot; Instagram: @jagonya_pedas</p>
+  </footer>
+
+  <script src="js/pesanan-msyaidilalfirdaus.js"></script>
+</body>
+</html>
